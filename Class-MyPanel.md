@@ -1,4 +1,3 @@
-## Class MyPanel
 
 ## Fields in the class
 
