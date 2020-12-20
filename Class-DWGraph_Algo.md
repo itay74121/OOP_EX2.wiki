@@ -12,7 +12,7 @@
 
 * all methods in the class are from the interface
 
-#examples for creating DWGraph_Algo
+## examples for creating DWGraph_Algo
 
 DWGraph_DS g1 = new DWGraph_DS(); // assumming that in g1 there are some nodes and edges 
 DWGraph_Algo ga1 = new DWGraph_Algo(g1); // create a graph algo object with graph
