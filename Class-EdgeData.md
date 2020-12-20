@@ -19,3 +19,13 @@
 ## Sub Classes
 
 * WrapEdgeData - Wrap the important data of the edge to the json
+
+## Examples for use of the class 
+
+#example for creating a EdgeData and WrapEdgeData
+EdgeData e1 = new EdgeData(5,6,7);// creates an edge from 5 to 6 with weight 7
+// creates an edge from 5 to 6 with weight 7 tag 2 and "some info" as info
+EdgeData e2 = new EdgeData(5,6,7,2,"some info");
+WrapEdgeData e = e1.new WrapEdgeData(); // create a wrap around the e1 object 
+// creates an object with src as 5 dest as 6 and w as 7
+
