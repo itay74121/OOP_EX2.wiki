@@ -12,3 +12,7 @@
 
 toString - creates a string representation of the graph
 equals - take another object o and say if it's equal to this graph.
+
+## Sub Classes
+
+* WrapDWGraph_DS - 
