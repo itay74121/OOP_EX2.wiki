@@ -32,3 +32,15 @@
 
 * WrapNodeData - Wrap the important data of the node to the json
 
+## example for use of the class 
+#Examples for creating Node Data object 
+NodeData node1 = new NodeData(wrapnodedata);
+NodeData node2 = new NodeData(5,8); // creates a node with key 5 and weight 8 
+// creates a node with key 5 tag 7 weight 8 some info string gro loaction 1.1.1
+NodeData node1 = new NodeData(5,7,8"some info",new GeoLocation(1,1,1));
+WrapNodeData n = node2.new WrapNodeData(); 
+// create a wrap to node data with key 5 and pos "1.0,1.0,1.0"
+NodeData node3 = new NodeData(n);// unwrap the node n and create a NodeData object
+
+
+
