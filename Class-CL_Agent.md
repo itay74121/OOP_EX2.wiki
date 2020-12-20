@@ -38,3 +38,21 @@
 * void	setSpeed(double v) - setting agents speed 
 * void	update(java.lang.String json) - updating from JSON to regular veriabels
 * void	updatePqueue(java.lang.String pokemons) - updating the array list that sorting the pokemons, the first pokemon is the best to go to and the last pokemon is the worse
+
+## examples of use of the class 
+
+
+
+#example of use of CL_Agent 
+// assume graph g 
+CL_Agent agent = new CL_Agent(g,0); // create an agent that starts at node 0
+//  create a new agent using the full contructor 
+// id of agent is 1 5 is the src node 8 is the value 2 is the speed of the agent
+// the location of the agent is (1,1,1)
+CL_Agent agent = new CL_Agent(g,1,5,8,2, new GeoLocation(1,1,1));
+// assume game as gameservice 
+agent.setSpeed(5); // sets the speed of the agent into 5
+agent.setGameService(game);// sets the agents game service 
+
+
+
