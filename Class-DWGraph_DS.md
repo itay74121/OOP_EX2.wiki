@@ -15,4 +15,4 @@ equals - take another object o and say if it's equal to this graph.
 
 ## Sub Classes
 
-* WrapDWGraph_DS - 
+* WrapDWGraph_DS - Wrap the important data of the graph to the json
