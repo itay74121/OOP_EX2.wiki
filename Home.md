@@ -1,4 +1,5 @@
 Welcome to the OOP_EX2 wiki!
+use the tool bar to navigate quickly and easily
 
 ## The Interfaces we used in our project
 
