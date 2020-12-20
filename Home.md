@@ -9,10 +9,21 @@ Welcome to the OOP_EX2 wiki!
 * geo_location
 * node_data
 
-## The classes that uses the interfaces
+## The classes that uses the interfaces (the api classes)
 
 * DWGraph_Algo
 * DWGraph_DS
 * EdgeData
 * GeoLocation
 * NodeData
+
+## The GameClient Classes
+
+ * AgentCommander
+ * Arena
+ * CL_Agent
+ * CL_Pokemon
+ * SharedLevelBuffer
+ * LoginFrame
+ * MyFrame2
+ * MyPanel
