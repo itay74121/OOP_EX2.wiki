@@ -1,5 +1,8 @@
 # Ex2
 
+* [Home](https://github.com/itay74121/OOP_EX2/wiki)
+* [Table of scores and levels](https://github.com/itay74121/OOP_EX2/wiki/Table-of-scores-and-levels)
+
 ## The Main Class
 
 * [Ex2](https://github.com/itay74121/OOP_EX2/wiki/Class-Ex2)
