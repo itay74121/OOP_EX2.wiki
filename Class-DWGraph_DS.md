@@ -17,3 +17,17 @@ equals - take another object o and say if it's equal to this graph.
 ## Sub Classes
 
 * WrapDWGraph_DS - Wrap the important data of the graph to the json
+
+## examples of use of the class 
+
+
+#examples for creating a graph 
+DWGraph_DS g1 = new DWGraph_DS(); // creates a new graph with no nodes and no edges
+g1.add(new NodeData(5,6)); // add a node to the graph 
+g1.add(new NodeData(6,7)); // add a node to the graph 
+g1.connect(5,6,9); // connect nodes 5 with 6 and put weight as 9 
+g1.removeNode(5);
+DWGraph_DS g2 = new DWGraph_DS(g1); // creates a deep copied graph of g1
+WrapDWGraph_Ds wg = g1.new WrapDWGraph_Ds(); // creates a wraped graph obejct 
+DWGraph_DS g3 = new DWGraph_DS(wg); // unwrap the wraped graph and create an object from it 
+
