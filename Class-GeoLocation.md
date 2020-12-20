@@ -17,7 +17,6 @@
 
 ## examples of use of the class 
 
-#examples for creating a GeoLocation object 
 GeoLocation l1 = new GeoLocation(1,1,1); // create a geolocation for (1,1,1)
 GeoLocation l2 = new GeoLocation(2,2,2); // create a geolocation for (2,2,2)
 l1.distance(l2); // calculates the distance between l1 and l2
