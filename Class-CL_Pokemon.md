@@ -23,3 +23,13 @@
 * void	setMin_dist(double mid_dist) - set minimale distance to the pokemon
 * void	setMin_ro(double min_ro)	
 * java.lang.String	toString() - converte to string
+
+## example for use of pokemon 
+-- create a pokemon at location (1,1,1) of type -1 value 8 and null edge 
+
+CL_Pokemon pokemon = new CL_Pokemon(new Point3D (1,1,1), -1,8,0,null);
+
+pokemon.getMin_dist(); //get the minimal distance to that pokemon 
+
+pokemon.getValue(); // get the value of the pokemon
+
