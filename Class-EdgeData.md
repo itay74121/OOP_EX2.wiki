@@ -18,4 +18,4 @@
 
 ## Sub Classes
 
-### WrapEdgeData - Wrap the important data of the edge to the json
+* WrapEdgeData - Wrap the important data of the edge to the json
