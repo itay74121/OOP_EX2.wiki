@@ -10,7 +10,7 @@ There are 24 levels, the numbers of the levels are 0 - 23. Every level is differ
 
 ## GOING INSIDE THE CODE
 
-#The frontend of the project
+# The frontend of the project
 
 In our game we have 2 frames, the login frame and the play frame. The login frame is the frame where you need to enter your ID and the level you want to play. In the play frame the game will print the graph and you will see the game running.
 
