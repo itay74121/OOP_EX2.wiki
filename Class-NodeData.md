@@ -1,6 +1,6 @@
-# NodeData Class
 
-## FIELDS IN THE CLASS
+
+## Fields in the Class
 
 * int key - is a unique key of the node
 * int tag - is a value that represent the weight to the node from the src.
@@ -10,12 +10,12 @@
 * hashmap neighbors - is a hashmap that takes a key and gives a node back
 * hashmap neighborsedges - is a hashmap that takes a key of a node and gives the weight from this node to the other.
 
-## CONSTRUCTORS SUMMARY
+## Constructors Summary
 
 * public NodeData(int key, double weight) - node constructor with key and weight
 * public NodeData(int key, int tag, double weight,String info, GeoLocation location) - constructor with key, tag, weight, info and geolocation
 
-## METHODS SUMMARY
+## Methods Summary
 
 * equals - takes an object o and tests if it equals to this nod
 * getNiWeights - return the neighbors weights hashmap
