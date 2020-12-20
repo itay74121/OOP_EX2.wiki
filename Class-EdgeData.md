@@ -15,3 +15,7 @@
 ## Methods summary 
 
 * public boolean equals(Object obj) - checking if object is from EDGEDATA type
+
+## Sub Classes
+
+### WrapEdgeData - Wrap the important data of the edge to the json
