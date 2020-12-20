@@ -1,1 +1,18 @@
 Welcome to the OOP_EX2 wiki!
+
+## The Interfaces we used in our project
+
+* directed_weighted_graph
+* dw_graph_algorithms
+* edge_data
+* game_service
+* geo_location
+* node_data
+
+## The classes that uses the interfaces
+
+* DWGraph_Algo
+* DWGraph_DS
+* EdgeData
+* GeoLocation
+* NodeData
