@@ -1,4 +1,4 @@
-# EX2 Wiki
+# EX2 README
 
 ## THE MAIN IDEA
 
