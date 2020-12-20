@@ -7,6 +7,7 @@
 
 * public DWGraph_DS() - creates an empty graph with no nodes.
 * public DWGraph_DS( DWGraph_DS g) - takes a graph g and copy all the nodes with connections to one another with weight and copy it to this graph
+* public DWGRaph_DS(WrapDWGraph_Ds g) - unwrap and creates a graph 
 
 ## Methods Summary
 
