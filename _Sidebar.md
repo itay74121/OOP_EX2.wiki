@@ -26,7 +26,7 @@
 * [CL_Pokemon](https://github.com/itay74121/OOP_EX2/wiki/Class-CL_Pokemon)
 * [SharedLevelBuffer](https://github.com/itay74121/OOP_EX2/wiki/Class-SharedLevelBuffer)
 
-### The Frames
+### The Graphics 
 
 * [LoginFrame](https://github.com/itay74121/OOP_EX2/wiki/Class-LoginFrame)
 * [MyFrame2](https://github.com/itay74121/OOP_EX2/wiki/Class-MyFrame2)
