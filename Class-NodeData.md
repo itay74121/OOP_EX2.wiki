@@ -27,3 +27,8 @@
 * public boolean removeNi_otherway(NodeData node) - checking if between 2 connected nodes, there is only connection from 2 to 1
 * public boolean removeNi_oneway(NodeData node) - checking if between 2 connected nodes, there is only connection from 1 to 2
 * public boolean removeNi_complete(NodeData node) - checking if all neighbors have been removed
+
+## Sub Classes 
+
+* WrapNodeData - Wrap the important data of the node to the json
+
